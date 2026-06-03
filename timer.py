@@ -84,7 +84,7 @@ def run_phase(phase, minutes, session):
                     break
 
             if not paused:
-                elapsed += 1 if elapsed < total else 0
+                elapsed += 1
                 if elapsed >= total:
                     break
     finally:
